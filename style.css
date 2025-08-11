@@ -5,7 +5,7 @@
 }
 
 body {
-    background-color: linear-gradient(rgb(42, 44, 44));
+    background-color: black;
     background-size: cover;
     display: flex;
     flex-direction: column;
@@ -91,3 +91,4 @@ h1 {
 
 
 }
+
